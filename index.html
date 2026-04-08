@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BiddyUp — Auctions with a tip of the hat</title>
+<meta name="description" content="BiddyUp runs friendly online auctions. Real stuff, real fast, real friendly. Live on HiBid.">
+
+<link rel="icon" type="image/png" href="assets/brand/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<!-- Preload the first few hero frames so the first paint has something to show -->
+<link rel="preload" as="image" href="assets/hero-frames/frame-001.jpg">
+<link rel="preload" as="image" href="assets/hero-frames/frame-030.jpg">
+<link rel="preload" as="image" href="assets/hero-frames/frame-060.jpg">
+<link rel="preload" as="image" href="assets/hero-frames/frame-090.jpg">
+<link rel="preload" as="image" href="assets/hero-frames/frame-121.jpg">
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- NAV                                                          -->
+<!-- ============================================================ -->
+<header class="nav">
+  <a class="nav__brand" href="#top" aria-label="BiddyUp home">
+    <img src="assets/brand/logo.png" alt="" class="nav__mark">
+    <span class="nav__wordmark">BiddyUp</span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#what">What we do</a>
+    <a href="#how">How it works</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav__cta" href="#contact">Browse auctions</a>
+</header>
+
+<!-- ============================================================ -->
+<!-- HERO — scroll-driven frame-mapped animation                  -->
+<!-- ============================================================ -->
+<section id="top" class="hero">
+  <div class="hero__sticky">
+    <canvas class="hero__canvas" aria-hidden="true"></canvas>
+
+    <div class="hero__top">
+      <p class="hero__eyebrow">🤠 Online auctions, done different</p>
+      <h1 class="hero__title">
+        Auctions with a
+        <span class="hero__title--accent">tip of the hat.</span>
+      </h1>
+    </div>
+
+    <div class="hero__bottom">
+      <p class="hero__sub">
+        Real stuff. Real fast. Real friendly.
+        Open the box, see what's inside.
+      </p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary" href="#contact">See live auctions</a>
+        <a class="btn btn--ghost" href="#how">How it works</a>
+      </div>
+      <p class="hero__scroll-hint">Scroll to unbox ↓</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- ABOUT                                                        -->
+<!-- ============================================================ -->
+<section id="about" class="section section--cream">
+  <div class="section__inner about">
+    <p class="section__eyebrow">Who we are</p>
+    <h2 class="section__title">
+      A friendlier kind of<br>
+      <span class="accent">auction company.</span>
+    </h2>
+    <div class="about__grid">
+      <div class="about__col">
+        <p class="lede">
+          BiddyUp is an online auction company built on one idea: the auction
+          should feel as fun as finding the stuff.
+        </p>
+        <p>
+          We source overstock, returns, and hidden-gem merchandise, then we put
+          it up for bid on HiBid. No auction-house intimidation. No stuffy
+          paddles. Just real items, honest descriptions, and a good time
+          finding what you didn't know you needed.
+        </p>
+        <p>
+          We run fast. We run friendly. We tip our hat.
+        </p>
+      </div>
+      <div class="about__col about__stats">
+        <div class="stat">
+          <div class="stat__num">Weekly</div>
+          <div class="stat__label">Auctions on HiBid</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">100%</div>
+          <div class="stat__label">Real photos, real items</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">🤠</div>
+          <div class="stat__label">Always friendly</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- WHAT WE DO                                                   -->
+<!-- ============================================================ -->
+<section id="what" class="section">
+  <div class="section__inner">
+    <p class="section__eyebrow">What we do</p>
+    <h2 class="section__title">
+      Everything under<br>
+      <span class="accent">the hat.</span>
+    </h2>
+    <div class="categories">
+      <article class="cat cat--primary">
+        <div class="cat__tag">Available now</div>
+        <h3 class="cat__title">General merch</h3>
+        <p class="cat__desc">
+          Returns, overstock, hidden gems. Tools, electronics, home goods,
+          outdoor, sports. The mystery box made legit.
+        </p>
+      </article>
+      <article class="cat">
+        <div class="cat__tag">Coming soon</div>
+        <h3 class="cat__title">Equipment</h3>
+        <p class="cat__desc">
+          Power tools, small machinery, shop gear. Professional lots for people
+          who actually use them.
+        </p>
+      </article>
+      <article class="cat">
+        <div class="cat__tag">Coming soon</div>
+        <h3 class="cat__title">Consignment</h3>
+        <p class="cat__desc">
+          Got something worth selling? We'll run it for you on HiBid and split
+          the win. No storefront needed.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- HOW IT WORKS                                                 -->
+<!-- ============================================================ -->
+<section id="how" class="section section--cream">
+  <div class="section__inner">
+    <p class="section__eyebrow">How it works</p>
+    <h2 class="section__title">
+      Three steps to<br>
+      <span class="accent">bid up.</span>
+    </h2>
+    <ol class="steps">
+      <li class="step">
+        <div class="step__num">01</div>
+        <h3 class="step__title">Browse the lot</h3>
+        <p class="step__desc">
+          Our auctions run on HiBid. You get real photos, honest descriptions,
+          and every lot is live for the full bidding window.
+        </p>
+      </li>
+      <li class="step">
+        <div class="step__num">02</div>
+        <h3 class="step__title">Bid up</h3>
+        <p class="step__desc">
+          Set your max, walk away, let HiBid do its thing. Or camp the final
+          minutes like a pro. Your call.
+        </p>
+      </li>
+      <li class="step">
+        <div class="step__num">03</div>
+        <h3 class="step__title">Tip of the hat</h3>
+        <p class="step__desc">
+          You win, we ship. Or swing by to pick up local. Either way, you
+          walked away with something good.
+        </p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- CONTACT / CTA                                                -->
+<!-- ============================================================ -->
+<section id="contact" class="section section--cta">
+  <div class="section__inner cta">
+    <h2 class="cta__title">
+      Ready to bid up?
+    </h2>
+    <p class="cta__sub">
+      Auctions live on HiBid. We'll have a link here the moment the first lot
+      drops. Drop your email to hear about it first.
+    </p>
+    <form class="cta__form" onsubmit="event.preventDefault(); this.querySelector('.cta__msg').textContent='🤠 Saved. We\'ll be in touch.';">
+      <label class="sr-only" for="email">Email address</label>
+      <input id="email" type="email" required placeholder="you@somewhere.com">
+      <button type="submit" class="btn btn--primary">Notify me</button>
+      <p class="cta__msg" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- FOOTER                                                       -->
+<!-- ============================================================ -->
+<footer class="foot">
+  <div class="foot__inner">
+    <div class="foot__brand">
+      <img src="assets/brand/wordmark-lockup.png" alt="BiddyUp" class="foot__lockup">
+      <p class="foot__tag">Auctions with a tip of the hat.</p>
+    </div>
+    <div class="foot__meta">
+      <p>© 2026 BiddyUp. All rights reserved.</p>
+      <p>Auctions hosted on HiBid.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts.js" defer></script>
+</body>
+</html>

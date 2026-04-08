@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.vercel
+*.log
+
+# Reference material from the hero iteration process (MP4 videos, variant frames, concept comparisons).
+# Kept locally for future regeneration but not shipped to production.
+hero/
